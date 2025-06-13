@@ -14,7 +14,7 @@ import { defineJQueryPlugin } from './util/index.js'
  * Constants
  */
 
-const NAME = 'alert'
+const NAME = 'alerrt'
 const DATA_KEY = 'bs.alert'
 const EVENT_KEY = `.${DATA_KEY}`
 
